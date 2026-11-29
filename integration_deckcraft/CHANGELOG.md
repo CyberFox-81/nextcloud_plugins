@@ -4,6 +4,10 @@
 -->
 # Changelog
 
+## 0.1.8 – 2026-11-28
+
+- DeckCraft 0.20.0 (commit 51da74c), which includes the embedding bridge this app uses (storytold/deckcraft#1809): the official DeckCraft build is used as is, without a patch
+
 ## 0.1.7 – 2026-11-09
 
 - DeckCraft 0.15.0 (commit 0623b43), which includes the embedding bridge this app uses (storytold/deckcraft#1809): the official DeckCraft build is used as is, without a patch
