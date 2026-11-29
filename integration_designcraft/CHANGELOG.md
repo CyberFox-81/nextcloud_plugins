@@ -4,6 +4,10 @@
 -->
 # Changelog
 
+## 0.1.7 – 2026-11-28
+
+- DesignCraft 0.22.0 (commit a3c3f68): the latest DesignCraft, with the embedding bridge rebased onto it
+
 ## 0.1.6 – 2026-10-27
 
 - DesignCraft 0.13.0 (commit 1abeda4): the latest DesignCraft, with the embedding bridge rebased onto it
