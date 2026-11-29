@@ -78,9 +78,10 @@ const DOCUMENT_EXTENSIONS = new Set<string>([{{DOCUMENT_EXTENSIONS_TS}}])
 /**
  * Where a plain Save goes, by the file name {{NAME}} saves under: the opened file's name at
  * first, and every name the user was asked about since (a new format, a read-only original), so
- * each is asked about once.
+ * each is asked about once. The opened file counts only when it is one of {{NAME}}'s documents:
+ * a file it only reads (a photo, a clip) is never replaced by an export of the same name unasked.
  */
-const saveTargets = new Map<string, string>([[file.name, file.path]])
+const saveTargets = new Map<string, string>(isDocument(file.name) ? [[file.name, file.path]] : [])
 /** The latest ETag this page read or wrote for each path; uploads only replace that version. */
 const etags = new Map<string, string>([[file.path, quoted(file.etag)]])
 /** Paths this page may write to without asking: the opened file if writable, and new files. */

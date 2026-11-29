@@ -1,6 +1,6 @@
 {
   "id": "photocraft",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "name": "PhotoCraft",
   "kind": "image editor",
   "noun": "image",
@@ -73,8 +73,8 @@
   "readme_limitations": "- Brush, gradient and swatch libraries stay in the browser's storage, as in PhotoCraft's own web version.",
   "bridge_notes": "With `?host=parent`, Save, Save As and Export ask the parent where to save (`photocraft:pick-save`), what PhotoCraft writes goes to the parent instead of the browser's downloads, and the parent (not PhotoCraft) guards leaving the page with unsaved changes. File › Open keeps the browser's own file picker.",
   "pick_save": true,
-  "upstream_ref": "dacecbfea1d5ca3270b44d09ac35e3d195618cb0",
-  "upstream_version": "0.16.0",
+  "upstream_ref": "81fe7ba5962a8f3715974121a4e85ece26400214",
+  "upstream_version": "0.23.1",
   "cargo_profile": "wasm-release",
   "cargo_features": "heif",
   "bindgen_flags": [

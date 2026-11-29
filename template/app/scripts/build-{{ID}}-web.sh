@@ -34,7 +34,7 @@ if [ ! -e "$SRC/.git" ]; then
 	git -C "$SRC" checkout --quiet "${{ID_UPPER}}_REF"
 fi
 
-if grep -rq '{{ID}}:ready' "$SRC/apps/{{ID}}-web/src"; then
+if grep -rq '{{BRIDGE_MARKER}}' "$SRC/apps/{{ID}}-web/src"; then
 	echo "{{NAME}} has the embedding bridge"
 elif [ -s "$PATCH" ]; then
 	git -C "$SRC" apply "$PATCH"

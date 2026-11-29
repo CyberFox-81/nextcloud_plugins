@@ -53,6 +53,9 @@ def values(cfg: dict) -> dict:
         "README_FEATURES": cfg["readme_features"].strip(),
         "README_LIMITATIONS": cfg.get("readme_limitations", "").strip() + ("\n" if cfg.get("readme_limitations") else ""),
         "PATCH_EXTRA": cfg.get("patch_extra", ""),
+        # What the build script looks for in the web app's sources to tell that the bridge this
+        # plugin needs is there (the patch's, when upstream has a bridge of its own without it).
+        "BRIDGE_MARKER": cfg.get("bridge_marker", f"{cfg['id']}:ready"),
         "BRIDGE_SOURCE": bridge_source(cfg),
         "PATCH_STEP": "" if cfg.get("bridge_upstream") else ", apply the patch",
         "BINDGEN_VERSION": cfg.get("bindgen_version", "0.2.129"),
